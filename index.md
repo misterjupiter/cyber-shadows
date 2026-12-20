@@ -19,7 +19,7 @@ Browse the Core Rulebook by chapter below.
 
 ### 1. The World
 - [The Sol System in 2220](Core%20Rulebook/1.%20The%20World/1.%20The%20Sol%20System%20in%202220.html)
-- [The Occult, Supernatural & Cosmic Horror Lorebook](Core%20Rulebook/1.%20The%20World/2.%20The%20Occult,%20Supernatural%20%26%20Cosmic%20Horror%20Lorebook.html)
+- [The Occult, Supernatural & Cosmic Horror](Core%20Rulebook/1.%20The%20World/2.%20The%20Occult,%20Supernatural%20%26%20Cosmic%20Horror%20Lorebook.html)
 - [Society, Class & Everyday Life](Core%20Rulebook/1.%20The%20World/3.%20Society,%20Class%20%26%20Everyday%20Life.html)
 - [Major Sprawls & Off-World Locations](Core%20Rulebook/1.%20The%20World/4.%20Major%20Sprawls%20%26%20Off-World%20Locations.html)
 - [Crime, Gangs & The Underworld](Core%20Rulebook/1.%20The%20World/5.%20Crime,%20Gangs%20%26%20The%20Underworld.html)
