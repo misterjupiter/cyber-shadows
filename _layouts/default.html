@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#090b10">
+    <meta name="theme-color" content="#151515">
     <title>{% if page.title %}{{ page.title }} | {% endif %}Cyber Shadows</title>
     <meta name="description" content="Cyber Shadows (2220) - a survival-horror cyberpunk tabletop RPG.">
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
@@ -11,10 +11,7 @@
   <body class="{% if page.url == '/' %}home-page{% else %}chapter-page{% endif %}">
     <header class="site-header">
       <nav class="nav-shell" aria-label="Primary navigation">
-        <a class="brand" href="{{ '/' | relative_url }}" aria-label="Cyber Shadows home">
-          <span class="brand-mark" aria-hidden="true">CS</span>
-          <span class="brand-name">CYBER <strong>SHADOWS</strong></span>
-        </a>
+        <a class="brand" href="{{ '/' | relative_url }}">Cyber Shadows</a>
         {% unless page.url == '/' %}
           <a class="back-link" href="{{ '/' | relative_url }}">← Rulebook index</a>
         {% endunless %}
@@ -27,9 +24,6 @@
       </article>
     </main>
 
-    <footer class="site-footer">
-      <span>CYBER SHADOWS // 2220</span>
-      <span class="footer-status"><i aria-hidden="true"></i> BLACKWALL STATUS: WATCHING</span>
-    </footer>
+    <footer class="site-footer">Cyber Shadows · 2220</footer>
   </body>
 </html>
