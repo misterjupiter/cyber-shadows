@@ -1,5 +1,6 @@
-Mireille "Ti-Loup" Jean-Baptiste
-I am an Initiated Solo who Rides With the Loa.
+### Mireille "Ti-Loup" Jean-Baptiste
+
+> I am an Initiated Solo who Rides With the Loa.
 
 SESSION TRACKING (CHANGES DURING PLAY)
 - XP: 0

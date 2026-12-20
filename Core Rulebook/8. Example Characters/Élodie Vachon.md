@@ -1,5 +1,6 @@
-Élodie Vachon
-I am an Illuminated Broker (Magic Flavor) who Walks the Synchronicity Wave.
+### Élodie Vachon
+
+> I am an Illuminated Broker (Magic Flavor) who Walks the Synchronicity Wave.
 
 SESSION TRACKING (CHANGES DURING PLAY)
 - XP: 0

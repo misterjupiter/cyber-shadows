@@ -1,5 +1,6 @@
-Marcus "Vane" Kowalski
-I am a SINless Solo who Fuses Flesh and Biotech.
+### Marcus "Vane" Kowalski
+
+> I am a SINless Solo who Fuses Flesh and Biotech.
 
 SESSION TRACKING (CHANGES DURING PLAY)
 - XP: 0

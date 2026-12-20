@@ -1,5 +1,6 @@
-Kaelen "Rook" Mercer
-I am a Company-Burned Hotshot (Protection Flavor) who Hunts the Unnatural.
+### Kaelen "Rook" Mercer
+
+> I am a Company-Burned Hotshot (Protection Flavor) who Hunts the Unnatural.
 
 SESSION TRACKING (CHANGES DURING PLAY)
 - XP: 0

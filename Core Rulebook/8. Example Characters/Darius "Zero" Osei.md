@@ -1,5 +1,6 @@
-Darius "Zero" Osei
-I am a Deprogrammed Tech (Magic Flavor) who Channels the Blackwall.
+### Darius "Zero" Osei
+
+> I am a Deprogrammed Tech (Magic Flavor) who Channels the Blackwall.
 
 SESSION TRACKING (CHANGES DURING PLAY)
 - XP: 0
