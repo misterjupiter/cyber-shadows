@@ -1,0 +1,12 @@
+title: Cyber Shadows
+description: A survival-horror cyberpunk tabletop RPG for the Cypher System
+
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      layout: default
+
+exclude:
+  - LICENSE

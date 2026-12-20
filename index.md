@@ -1,3 +1,8 @@
+---
+title: Cyber Shadows
+body_class: home-page
+---
+
 # Cyber Shadows
 
 "The brighter the neon, the deeper the shadow behind it."
