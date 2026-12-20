@@ -5,13 +5,13 @@ body_class: home-page
 
 # Cyber Shadows
 
-"The brighter the neon, the deeper the shadow behind it."
+> "The brighter the neon, the deeper the shadow behind it."
 
 Cyber Shadows (2220) is a survival-horror cyberpunk tabletop RPG built on the Cypher System. Megacorporations have replaced nation-states across a hard-physics Sol System—no FTL, no artificial gravity, no energy shields—while the Blackwall barely holds back rogue Old Net AIs and cosmic horrors bleeding into the real world.
 
 From the flood-walled streets of the Great Lakes Corridor to the cold vacuum of the Belt, you play as operatives—Solos, Hotshots, Brokers, Techs, or occult specialists—caught between corporate conspiracies and a hidden Shadow War.
 
-Check your Neuroport, count your rounds, and watch the shadows. In 2220, knowing when to run keeps you alive.
+> Check your Neuroport, count your rounds, and watch the shadows. In 2220, knowing when to run keeps you alive.
 
 Browse the Core Rulebook by chapter below.
 
